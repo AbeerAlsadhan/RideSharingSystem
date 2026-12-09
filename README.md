@@ -71,7 +71,7 @@ RideSharingSystem/
 
 ## Report
 
-The full report is in [`docs/CSC212_Project_Report.pdf`](docs/CSC212_Project_Report.pdf).
+The full report is in [`CSC212_Project_Report.pdf`](CSC212_Project_Report.pdf).
 It covers the class diagram, the complexity analysis of every BST and system method with a
 comparison to Phase 1, the nested BST indexes, the real tree shapes, time slots as BST keys,
 and the bonus.
