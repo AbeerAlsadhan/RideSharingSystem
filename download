@@ -1,0 +1,14 @@
+# Compiled classes
+*.class
+out/
+build/
+
+# IDE files
+nbproject/
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+__MACOSX/
